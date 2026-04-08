@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 240 15% 6%;
+        --foreground: 0 0% 95%;
+        --card: 240 12% 10%;
+        --card-foreground: 0 0% 95%;
+        --popover: 240 12% 10%;
+        --popover-foreground: 0 0% 95%;
+        --primary: 270 70% 60%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 240 10% 16%;
+        --secondary-foreground: 0 0% 90%;
+        --muted: 240 8% 14%;
+        --muted-foreground: 240 5% 55%;
+        --accent: 330 80% 60%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 240 8% 18%;
+        --input: 240 8% 18%;
+        --ring: 270 70% 60%;
+        --chart-1: 270 70% 60%;
+        --chart-2: 330 80% 60%;
+        --chart-3: 210 80% 60%;
+        --chart-4: 45 90% 55%;
+        --chart-5: 160 60% 45%;
+        --radius: 0.75rem;
+        --sidebar-background: 240 12% 8%;
+        --sidebar-foreground: 0 0% 90%;
+        --sidebar-primary: 270 70% 60%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 240 10% 14%;
+        --sidebar-accent-foreground: 0 0% 90%;
+        --sidebar-border: 240 8% 16%;
+        --sidebar-ring: 270 70% 60%;
+
+        --font-heading: 'Playfair Display', serif;
+        --font-body: 'Inter', sans-serif;
+        --gold: 45 90% 55%;
+    }
+
+    .dark {
+        --background: 240 15% 6%;
+        --foreground: 0 0% 95%;
+        --card: 240 12% 10%;
+        --card-foreground: 0 0% 95%;
+        --popover: 240 12% 10%;
+        --popover-foreground: 0 0% 95%;
+        --primary: 270 70% 60%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 240 10% 16%;
+        --secondary-foreground: 0 0% 90%;
+        --muted: 240 8% 14%;
+        --muted-foreground: 240 5% 55%;
+        --accent: 330 80% 60%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 0 62.8% 30.6%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 240 8% 18%;
+        --input: 240 8% 18%;
+        --ring: 270 70% 60%;
+        --chart-1: 270 70% 60%;
+        --chart-2: 330 80% 60%;
+        --chart-3: 210 80% 60%;
+        --chart-4: 45 90% 55%;
+        --chart-5: 160 60% 45%;
+        --sidebar-background: 240 12% 8%;
+        --sidebar-foreground: 0 0% 90%;
+        --sidebar-primary: 270 70% 60%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 240 10% 14%;
+        --sidebar-accent-foreground: 0 0% 90%;
+        --sidebar-border: 240 8% 16%;
+        --sidebar-ring: 270 70% 60%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+
+    body {
+        @apply bg-background text-foreground font-body;
+    }
+}
+
+@layer utilities {
+    .glow-purple {
+        box-shadow: 0 0 20px rgba(139, 92, 246, 0.3), 0 0 60px rgba(139, 92, 246, 0.1);
+    }
+
+    .glow-pink {
+        box-shadow: 0 0 20px rgba(236, 72, 153, 0.3), 0 0 60px rgba(236, 72, 153, 0.1);
+    }
+
+    .glow-gold {
+        box-shadow: 0 0 20px rgba(234, 179, 8, 0.3), 0 0 60px rgba(234, 179, 8, 0.1);
+    }
+
+    .text-gradient {
+        background: linear-gradient(135deg, #a855f7, #ec4899, #6366f1);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .text-gradient-gold {
+        background: linear-gradient(135deg, #f59e0b, #eab308, #d97706);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .bg-gradient-main {
+        background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(236, 72, 153, 0.1), rgba(99, 102, 241, 0.1));
+    }
+
+    .bg-gradient-card {
+        background: linear-gradient(145deg, rgba(139, 92, 246, 0.08), rgba(236, 72, 153, 0.05));
+    }
+}
